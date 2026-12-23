@@ -1,0 +1,20 @@
+# Gradle / build
+.gradle/
+build/
+app/build/
+local.properties
+
+# Hasil build APK
+apk_output/
+
+# Proyek versi bundled (arsip)
+PRICE-FIX/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# CATATAN: keystore/ dan identitas signing (password/alias) SENGAJA TIDAK di-ignore
+# sesuai permintaan (diperlukan untuk build & update APK dengan kunci yang sama).
